@@ -27,12 +27,12 @@ struct EditSheet: View {
                         .font(.title)
                         .bold()
                 }
-             
+                
                 
                 ColorChooser(selectedColor: $selectedColor)
                 
                 Spacer()
-                   
+                
             }
             .foregroundStyle(selectedColor)
             .padding()
@@ -50,9 +50,8 @@ struct EditSheet: View {
                 }
             }
         }
-  
-        
     }
+        
 
 
 #Preview {
